@@ -8,7 +8,7 @@ You can still use "-Clink-arg=-Tsrc/linker.ld", because "src/linker.ld" is copie
 ![image](https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/c470ca24-3ff2-49e1-a0a1-1ef0de92a856)
 
 ## How to start your OS:
-after the first time you `cd os` and `make run` , you can run the following command to start your OS
+after the first time you `cd os` and `make run` , you can run the following command to start your OS, you can find this command in rCore-Tutorial-v3/os/Makefile
 ```bash
 qemu-system-riscv64 \
         -machine virt \
