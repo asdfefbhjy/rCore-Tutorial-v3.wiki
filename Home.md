@@ -28,5 +28,6 @@ qemu-system-riscv64 \
 # ch1 exercises:
 ## exercise 2: 
 ```shell
-riscv64-unknown-elf-gcc  frame_pointer.c -fno-omit-frame-pointer -o frame_pointer
+riscv64-unknown-elf-gcc  frame_pointer.c -fno-omit-frame-pointer -o frame_pointer  
+qemu-riscv64 ./frame_pointer
 ```
