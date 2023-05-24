@@ -31,3 +31,6 @@ qemu-system-riscv64 \
 riscv64-unknown-elf-gcc  frame_pointer.c -fno-omit-frame-pointer -o frame_pointer  
 qemu-riscv64 ./frame_pointer
 ```
+
+    qemu-system-riscv64: It can be used to load a complete linux operating system image.
+    qemu-riscv64: It can be used to execute program's binary directly without need of a complete operating system.
