@@ -34,3 +34,4 @@ qemu-riscv64 ./frame_pointer
 
     qemu-system-riscv64: It can be used to load a complete linux operating system image.
     qemu-riscv64: It can be used to execute program's binary directly without need of a complete operating system.
+https://10x-engineers.github.io/riscv-ci-partners/Building_qemu/#:~:text=Here%20two%20types%20of%20QEMUemulators%20will%20be%20used,directly%20without%20need%20of%20a%20complete%20operating%20system.
