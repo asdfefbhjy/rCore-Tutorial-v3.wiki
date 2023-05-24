@@ -25,3 +25,8 @@ qemu-system-riscv64 \
 `make gdbclient `
 ![image](https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/9aa85302-a749-4a50-944c-953002f86247)
 
+# ch1 exercises:
+## exercise 2: 
+```shell
+riscv64-unknown-elf-gcc  frame_pointer.c -fno-omit-frame-pointer -o frame_pointer
+```
