@@ -1,5 +1,14 @@
 # Welcome to the rCore-Tutorial-v3 wiki!
 
+# debug your code:
+reference: http://rcore-os.cn/rCore-Tutorial-Book-v3/appendix-b/index.html#gdb
+![image](https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/8ecd74cb-669d-4252-98de-eee39168bec8)
+In file os/Makefile, change `cargo build --release`  to `cargo build`, 
+![image](https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/b8c6ab82-0d1d-4b4e-b6d0-6de206a903d9)
+or in the following debug process, you will NOT see the source code as you expected, because it is **optimized out when built in the release mode **
+![image](https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/1e037830-32ce-4c46-a016-35970b891724)
+
+
 # ch1 branch: 
 Wrong : If you use "-Clink-arg=-Tsrc/linker.ld" ,  rust-lld can still  find linker script  "src/linker-qemu.ld",  but it's better to give the exactly correct filename    
 <img width="735" alt="image" src="https://github.com/OccupyMars2025/rCore-Tutorial-v3/assets/31559413/133d330c-9fd0-4313-a9bb-69990aa59b4a">
